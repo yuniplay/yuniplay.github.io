@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service – Mochi Duo: Logic Puzzle</title>
+<style>body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:760px;margin:0 auto;padding:24px 20px 48px;line-height:1.6;color:#2b2b33;background:#fffaf7}
+header{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between;border-bottom:1px solid #f0dcd6;padding-bottom:12px;margin-bottom:24px}
+header a.brand{font-weight:700;font-size:20px;color:#e0607e;text-decoration:none}
+nav a{margin-left:14px;color:#4a6fd1;text-decoration:none}
+h1{font-size:28px;line-height:1.25}h2{font-size:19px;margin-top:28px}
+a{color:#4a6fd1}footer{margin-top:40px;border-top:1px solid #f0dcd6;padding-top:12px;font-size:14px;color:#77707a}</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">YuniPlay</a><nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
+<main>
+<h1>Terms of Service for Mochi Duo: Logic Puzzle</h1>
+<p>Effective date: December 27, 2026</p>
+<p>These Terms of Service (“Terms”) are an agreement between you and YuniPlay (“we”, “us”) about your use of Mochi Duo: Logic Puzzle (the “Game”). By downloading or playing the Game, you agree to these Terms. If you do not agree, please do not use the Game.</p>
+<h2>1. Using the Game</h2>
+<p>We give you a personal, non-exclusive, non-transferable licence to download and play the Game on devices you own or control, for your own non-commercial use. You may not copy, modify, sell, reverse engineer or redistribute the Game, or use cheats, bots or other tools that interfere with it.</p>
+<h2>2. Ads</h2>
+<p>The Game is free to play and shows ads, including ads you can choose to watch for in-game rewards. How ads use data is explained in our <a href="privacy.html">Privacy Policy</a>.</p>
+<h2>3. Virtual items and in-app purchases</h2>
+<p>Coins, hints and other in-game items have no real-world value and cannot be exchanged for money. If the Game offers in-app purchases, they are processed by Google Play under Google Play's terms, and refunds are handled under Google Play's refund policies and the consumer law that applies to you. We may change in-game prices and items over time.</p>
+<h2>4. Your consumer rights</h2>
+<p>Nothing in these Terms limits any rights you have under consumer protection laws that apply to you.</p>
+<h2>5. Changes and availability</h2>
+<p>We may update, change or stop offering the Game or parts of it. We will try to give notice of major changes through the Game or this page.</p>
+<h2>6. Intellectual property</h2>
+<p>The Game, including its puzzles, artwork, characters, story, music and code, belongs to us or our licensors and is protected by law.</p>
+<h2>7. Disclaimer</h2>
+<p>The Game is provided “as is”. To the extent permitted by law, we do not promise that the Game will always be available, error-free or compatible with every device.</p>
+<h2>8. Limitation of liability</h2>
+<p>To the extent permitted by law, we are not liable for indirect or consequential losses arising from your use of the Game. Our total liability to you will not exceed the amount you paid us in the 12 months before the claim.</p>
+<h2>9. Privacy</h2>
+<p>Our <a href="privacy.html">Privacy Policy</a> explains how information is handled when you play.</p>
+<h2>10. Governing law</h2>
+<p>These Terms are governed by the laws of Vietnam, without affecting any mandatory consumer protection rights you have in the country where you live.</p>
+<h2>11. Changes to these Terms</h2>
+<p>We may update these Terms. The new version will be posted on this page with a new effective date. If you keep playing after a change, you accept the updated Terms.</p>
+<h2>12. Contact</h2>
+<p>Questions about these Terms: <a href="mailto:yuniplay66@gmail.com">yuniplay66@gmail.com</a></p>
+</main>
+<footer>&copy; 2026 YuniPlay &middot; Contact: <a href="mailto:yuniplay66@gmail.com">yuniplay66@gmail.com</a></footer>
+</body>
+</html>
